@@ -13,7 +13,7 @@ Plugin oficial da [Rica](https://rica.com.br) para quem organiza as próprias fi
   - `registrar-lancamentos`: registrar, corrigir e remover lançamentos, parcelados e recorrentes;
   - `objetivos-metas-e-habitos`: objetivos, metas, hábitos, marcações e avisos;
   - `categorias-e-caixas`: categorias, conceitos e caixas do orçamento;
-  - `contas-e-open-finance`: pessoas, contas, cartões, investimentos e as conexões com bancos e B3.
+  - `contas-e-open-finance`: pessoas, contas, cartões, eventos (investimentos, bens e dívidas) e as conexões com bancos e B3.
 
 ## Como o acesso funciona
 

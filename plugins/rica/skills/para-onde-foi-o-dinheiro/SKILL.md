@@ -25,7 +25,7 @@ Combine o período antes de buscar (este mês, o mês passado, os últimos três
 ## 4. Patrimônio (se a pessoa pedir)
 
 - `listar-contas-rica` e `listar-cartoes-rica`: saldos e faturas.
-- `listar-investimentos-rica`: bens, dívidas e posições importadas (B3 e Open Finance).
+- `listar-investimentos-rica`: eventos (bens, dívidas, aplicações manuais e posições importadas da B3 e do Open Finance), na lista `eventos` da resposta.
 
 ## Entrega
 

@@ -35,7 +35,7 @@ Se a resposta disser que o lançamento mudou durante a operação, leia de novo 
 
 ## Remover
 
-Mostre qual lançamento sai e peça confirmação. Só então chame `remover-lancamento-rica` com `confirmar: true`. Numa série, sai só a ocorrência indicada. Se o lançamento veio do banco (`importadoViaOpenFinance: true`), pergunte antes se a pessoa prefere mudar o tipo para excluído, que tira o valor das contas sem apagar o registro.
+Mostre qual lançamento sai e peça confirmação. Só então chame `remover-lancamento-rica` com `confirmar: true`. Os demais lançamentos da série são mantidos. Se o lançamento veio do banco (`importadoViaOpenFinance: true`), pergunte antes se a pessoa prefere mudar o tipo para excluído, que tira o valor das contas sem apagar o registro.
 
 ## Conferir
 
