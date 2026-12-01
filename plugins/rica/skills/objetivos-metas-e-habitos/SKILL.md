@@ -26,7 +26,9 @@ Mostre a cadeia inteira antes de gravar:
 2. `criar-realizacao-objetivo-rica`: o resultado (ex.: juntar R$ 12.000,00 até dezembro) e o processo (ex.: guardar R$ 1.000,00 por mês; ou treinar 3 vezes por semana);
 3. `criar-meta-rica`: financeira com processo, nome, valor, caixas e projetos (`projetosIds: []` vale para todos); hábito com processo, nome e vezes por ciclo.
 
-Valores realistas: compare com o que a pessoa já movimenta (`listar-lancamentos-rica` dos últimos meses) e diga se a meta cabe. Frequências: diária, semanal, quinzenal, mensal, bimestral, trimestral, semestral, anual e uma vez.
+Para metas financeiras, use `listar-lancamentos-rica` para comparar o valor escolhido pela pessoa com a diferença entre as entradas e as saídas registradas em cada um dos últimos meses. Mostre os valores lado a lado e confirme com a pessoa o valor que ela quer cadastrar.
+
+Frequências: diária, semanal, quinzenal, mensal, bimestral, trimestral, semestral, anual e uma vez.
 
 ## Avisos da meta
 

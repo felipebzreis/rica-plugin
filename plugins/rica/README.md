@@ -2,6 +2,8 @@
 
 Plugin oficial da [Rica](https://rica.com.br) para quem organiza as próprias finanças e as da família. Com ele, o Claude, o Claude Code, o ChatGPT e o Codex conversam com a sua conta da Rica: mostram para onde foi o dinheiro, registram e corrigem gastos, conectam seus bancos pelo Open Finance e montam objetivos, metas e hábitos com você.
 
+As análises do plugin Rica têm finalidade informativa e não constituem aconselhamento financeiro profissional.
+
 É preciso ter uma conta da Rica com plano ativo. Cada pessoa entra com a própria conta e vê só os próprios dados.
 
 ## O que vem no plugin
