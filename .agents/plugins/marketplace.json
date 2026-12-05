@@ -8,7 +8,7 @@
       "name": "rica",
       "source": {
         "source": "local",
-        "path": "./plugins/rica"
+        "path": "./codex"
       },
       "policy": {
         "installation": "AVAILABLE",

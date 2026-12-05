@@ -44,7 +44,7 @@ O segundo comando abre o login da Rica no navegador. Feito o login, abra uma ses
 | --- | --- |
 | `plugins/rica/skills/` | Skills compartilhadas pelas duas plataformas |
 | `plugins/rica/.claude-plugin/plugin.json` e `.mcp.json` | Manifesto e conector do Claude |
-| `plugins/rica/.codex-plugin/plugin.json` | Manifesto do Codex (usa o mesmo `.mcp.json`) |
+| `codex/.codex-plugin/plugin.json` | Manifesto do Codex. O espelho recebe o MCP e as skills via `scripts/preparar-codex.sh` |
 | `openai/plugin.json` e `openai/mcp.json` | Manifesto portátil da OpenAI, usado só no ZIP do diretório do ChatGPT |
 | `.claude-plugin/marketplace.json` | Marketplace do Claude Code |
 | `.agents/plugins/marketplace.json` | Marketplace do Codex |
